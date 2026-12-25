@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>動一下</title>
+<meta name="description" content="選姿勢和時間，馬上有影片可以跟著動。">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="apple-mobile-web-app-title" content="動一下">
+<meta name="theme-color" content="#ECE9F7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#1D1838" media="(prefers-color-scheme:dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><h1>動一下</h1><button type="button" id="lucky">幫我決定</button></header>
+<main>
+<div id="pose" class="pose" role="group" aria-label="姿勢"></div>
+<div id="mins" class="mins" role="group" aria-label="時長（分鐘）"></div>
+<section id="pick" aria-live="polite"></section>
+<div class="quick"><button type="button" data-list="ob">開書式伸展</button><button type="button" data-list="face">下巴和臉部放鬆</button></div>
+<details id="more"><summary>想更精準一點<span id="moreNow"></span></summary><div id="filters"></div></details>
+</main>
+<nav><button type="button" id="addBtn">加影片</button><button type="button" id="mineBtn">我的清單</button></nav>
+<dialog id="dlg" aria-labelledby="dlgT"><div class="dh"><h2 id="dlgT"></h2><button type="button" id="dlgX">關閉</button></div><div id="dlgB"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
